@@ -1,0 +1,4 @@
+cuda_edge_detector
+results/edges.pgm
+results/run.log
+*.o
